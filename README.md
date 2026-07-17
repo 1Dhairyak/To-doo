@@ -14,6 +14,7 @@ A polished, single-file to-do app built in plain HTML, CSS, and JavaScript — n
 - **Web Audio sound effects** — synthesised via the Web Audio API (zero external files)
 - **localStorage persistence** — tasks survive page reloads
 - **Dark mode** — automatic via `prefers-color-scheme`
+- **Accessible controls** — icon-only buttons have proper `aria-label`s
 
 ## 🔊 Sound Design
 
@@ -38,31 +39,13 @@ Every action has a unique synthesised sound — no audio files required:
 
 ## 🚀 Usage
 
-Just open `todo.html` in any browser. No install. No npm. No server.
+Just open `index.html` in any browser. No install. No npm. No server.
 
 ```bash
-# Clone and open
 git clone https://github.com/1Dhairyak/To-doo.git
 cd To-doo
-open todo.html   # macOS
-# or double-click todo.html on Windows/Linux
+open index.html   # macOS
+# or double-click index.html on Windows/Linux
 ```
 
 ## 🗂 File Structure
-
-```
-To-doo/
-└── todo.html    # The entire app (~300 lines)
-```
-
-## 🛣 Roadmap
-
-- [ ] Drag-and-drop reordering
-- [ ] Due dates + overdue highlighting
-- [ ] Sub-tasks / checklists
-- [ ] Export as `.txt` / `.csv`
-- [ ] PWA manifest + service worker
-
----
-
-Built with ♥ by [Dhairya](https://github.com/1Dhairyak)
